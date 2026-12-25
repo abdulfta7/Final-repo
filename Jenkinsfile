@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     tools {
-        maven 'Maven-3'   // لازم الاسم ده يطابق الاسم اللي هتعرفه في Jenkins
+        maven 'maven-3'   // لازم الاسم ده يطابق الاسم اللي هتعرفه في Jenkins
         jdk 'JDK-17'      // لازم الاسم ده يطابق الاسم اللي هتعرفه في Jenkins
     }
 
