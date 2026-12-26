@@ -2,8 +2,8 @@ pipeline {
     agent any
 
     tools {
-        maven 'maven-3'   // لازم الاسم ده يطابق الاسم اللي هتعرفه في Jenkins
-        jdk 'JDK-17'      // لازم الاسم ده يطابق الاسم اللي هتعرفه في Jenkins
+        maven 'maven-3'  
+        jdk 'JDK-17'    
     }
 
     stages {
@@ -28,7 +28,7 @@ pipeline {
 
     post {
         always {
-            // بيحفظ ملف الـ JAR وتقارير التست بعد كل Build
+            
             junit allowEmptyResults: true, testResults: 'target/surefire-reports/*.xml'
             archiveArtifacts artifacts: 'target/*.jar', fingerprint: true
         }
